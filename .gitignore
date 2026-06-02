@@ -1,0 +1,12 @@
+# Never commit secrets
+.secrets
+*.key
+*.pem
+.env
+.env.*
+
+# OS cruft
+.DS_Store
+
+# Claude Code workspace
+.claude/
